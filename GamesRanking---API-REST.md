@@ -14,5 +14,5 @@ Ao inicializar o serviço, automaticamente através da ferramenta flyway, é cri
 => Lista Jogadores = http://localhost:8080/players 
 => Salvar jogador = http://localhost:8080/players/save
 => Atualizar jogador = http://localhost:8080/players/update
-=> Excluir jogador = http://lcoalhost:8080/{id}
+=> Excluir jogador = http://localhost:8080/{id}
 
